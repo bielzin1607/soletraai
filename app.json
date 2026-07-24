@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "GênioQuiz",
+    "slug": "genioquiz",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0f0f1a",
+    "icon": "./assets/icon.png",
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0f0f1a"
+      },
+      "package": "com.genioquiz.app",
+      "versionCode": 1,
+      "permissions": []
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 220,
+          "resizeMode": "contain",
+          "backgroundColor": "#0f0f1a"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "99e76d39-9329-4fae-b53a-e6061e6fc754"
+      }
+    }
+  }
+}
